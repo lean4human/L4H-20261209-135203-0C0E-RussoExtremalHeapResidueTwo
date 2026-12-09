@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-135203-0C0E-RussoExtremalHeapResidueTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(n\\ge 2\\) be a natural number with \\(n\\equiv 2\\pmod 4\\). Start Russo’s extremal Heap sweep at the identity array. Does the prescribed sweep emit every permutation exactly once, in a list of length \\(n!\\) whose consecutive arrays differ by the recorded transposition of two distinct positions, and finish at reversal, the lexicographically greatest array? At \\(n=2\\) the sweep is the single swap of the two positions, with the identity and reversal emitted in that order.\n\nFor \\(n\\ge 6\\), let \\(U\\) be the net permutation of the prescribed penultimate call and let \\(T\\) be reversal. Prove that \\(Z_n=U^{-n}T\\) is an \\(n\\)-cycle, so that \\(Z_n^j(n)\\) for \\(0\\le j<n\\) lists the parked items in block order. Show that each top-level swap partner lies below position \\(n\\), that the emitted list is the ordered concatenation of lower calls joined by those recorded swaps, and that the sweep has net state \\(U^n Z_n=T\\).",
+          "title": "Does Russo’s extremal Heap sweep work for sizes congruent to 2 modulo 4?",
+          "value": "The cycle criterion decides whether the prescribed top-level parking order works at every size congruent to two modulo four. It yields a single-swap enumeration from the identity to reversal at each of those sizes."
+        },
+        "zh": {
+          "statement": "设自然数 \\(n\\ge 2\\) 且 \\(n\\equiv 2\\pmod 4\\)。从恒等数组开始执行 Russo 的极值 Heap 扫描。该扫描是否恰好输出每个排列一次，输出列表长度为 \\(n!\\)，每对相邻数组恰由所记录的两个不同位置的换位相连，并最终到达字典序最大的反转数组？当 \\(n=2\\) 时，扫描只交换两个位置一次，依次输出恒等数组和反转数组。\n\n当 \\(n\\ge6\\) 时，记 \\(U\\) 为指定的倒数第二层调用的净置换，\\(T\\) 为反转。证明 \\(Z_n=U^{-n}T\\) 是一个 \\(n\\)-循环，从而 \\(Z_n^j(n)\\) 在 \\(0\\le j<n\\) 时按块顺序列出停放的元素。还要证明每次顶层交换与位置 \\(n\\) 配对的位置都小于 \\(n\\)，输出列表按递归顺序拼接各个下层调用的输出，并在块边界执行所记录的交换，且扫描的净状态为 \\(U^n Z_n=T\\)。",
+          "title": "Russo 的极值 Heap 扫描对模 4 余 2 的规模是否正确？",
+          "value": "循环判据决定指定的顶层停放顺序是否适用于每个模 4 余 2 的规模。它给出从恒等数组出发、每步只交换一次并在反转数组结束的枚举。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Luís M. S. Russo"
+        ],
+        "locator": "arXiv:2611.22780v1, §10 item 1 (printed p. 20), with Definition 22 and Theorem 23(a)–(c) (printed pp. 16–17).",
+        "path": "README.md",
+        "prior_credit": "Russo proves correctness conditional on the cycle criterion and proves the residue-zero case in Theorem 23(a)–(b). He checks the cycle criterion through 10,000 in Theorem 23(c). TrureTuring contributors prove the full residue-two case in RussoExtremalHeap.result.",
+        "revision": "3a1ebd5817fa05fe231336798b646424ffd5b430",
+        "sha256": "a81d78d8a108aab90cbb848a7a1db12f896db79e7a211063a4f06c0c6e725951"
+      },
+      "state": "preparing",
+      "target_digest": "afe6573f2067637b700f5450d5406438c2f2eb2e23b7e77d59f23a099c8030cc"
+    }
+  }
 }
